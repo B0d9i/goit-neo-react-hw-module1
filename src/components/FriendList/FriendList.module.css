@@ -1,0 +1,23 @@
+.friendList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  justify-content: center;
+  max-width: 900px;
+  width: 100%;
+}
+
+.friendList li {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .friendList {
+    gap: 15px;
+    justify-content: center;
+  }
+}
+

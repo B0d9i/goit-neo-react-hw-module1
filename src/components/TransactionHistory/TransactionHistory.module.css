@@ -1,0 +1,65 @@
+.transactionHistory {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.transactionHistory th,
+.transactionHistory td {
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.transactionHistory th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.transactionHistory th:first-child {
+  border-top-left-radius: 12px;
+}
+
+.transactionHistory th:last-child {
+  border-top-right-radius: 12px;
+}
+
+.transactionHistory tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.transactionHistory tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.transactionHistory tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.transactionHistory tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.transactionHistory tbody tr:nth-child(even):hover {
+  background-color: #f0f0f0;
+}
+
+.transactionHistory td {
+  color: #333;
+  font-size: 15px;
+}
+
+.transactionHistory td:first-child {
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
